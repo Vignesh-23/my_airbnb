@@ -96,7 +96,7 @@ function AirBNBListingsModule(listingsSelector = "#listings") {
               src="${listing.picture_url || 'https://via.placeholder.com/400x250?text=No+Image'}" 
               class="listing-image" 
               alt="${listing.name || 'AirBNB Listing image'}"
-              onerror="this.src='/image_not_found.jpg'"
+              onerror="this.src='./image_not_found.jpg'"
             />
             <div class="position-absolute top-0 end-0 m-3">
               <span class="price-badge">${formatPrice(listing.price)}</span>
